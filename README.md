@@ -6,6 +6,8 @@ William's AI Studio is an open-source monorepo for an agent platform built for t
 
 This repository is published as a source-first open-source release. Local secrets, runtime logs, generated traces, build outputs, database volumes, and unreviewed data artifacts are intentionally excluded from the public source tree.
 
+Note: the repo includes Roys Alpha's old version and has not included the latest version of where users can select multiple harnesses
+
 ## Projects
 
 | Public name | Path | Purpose |
