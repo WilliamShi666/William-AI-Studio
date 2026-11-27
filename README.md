@@ -1,6 +1,6 @@
 # William's AI Studio
 
-William's AI Studio is an open-source monorepo for AI agent workflows, a local Claude Code UI, and a multidisciplinary visual tutoring system.
+William's AI Studio is an open-source monorepo for an agent platform built for teams, a local Claude Code UI, and a multidisciplinary visual tutoring system.
 
 [中文说明](README.zh-CN.md)
 
