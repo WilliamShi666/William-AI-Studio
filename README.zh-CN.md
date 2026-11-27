@@ -2,7 +2,7 @@
 
 [English README](README.md)
 
-William's AI Studio 是一个开源 monorepo，包含三个主要项目：AI Agent 平台、本地 Claude Code 工作流 UI，以及面向 A-Level/AP 多学科教学的图文助教系统。
+William's AI Studio 是一个开源 monorepo，包含三个主要项目：面向团队的AI Agent 平台、本地 Claude Code UI，以及面向 A-Level/AP 多学科教学的图文助教系统。
 
 这个仓库采用“源码优先”的开源方式。真实密钥、运行日志、生成轨迹、构建产物、数据库卷和未经审核的数据文件不会放进普通 git 历史。
 
